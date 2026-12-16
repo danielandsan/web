@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <script type="text/JavaScript" src="quizz.js"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario</title>
+    <link rel="stylesheet" href="quizz.css">
+</head>
+<body>
+    <a href="index.html">Inicio</a>
+    <div class="contenedor-cuestionario">
+
+        <h1>Cuestionario de Desarrollo Web </h1>
+
+        <p>Responde las 5 preguntas sobre filosofía</p>
+
+        <form id="formulario">
+
+            <div class="pregunta" id="bloque1">
+                <h3>1. ¿Qué método usaba Sócrates para llegar a la verdad?</h3>
+                <label><input type="radio" name="pregunta1" value="a"> Mayeutica</label>
+                <label><input type="radio" name="pregunta1" value="b"> Mito del carro alado</label>
+                <label><input type="radio" name="pregunta1" value="c"> La duda metódica</label>
+                <div class="correccion"></div>
+            </div>
+
+            <div class="pregunta" id="bloque2">
+                <h3>2. ¿Cuál es el origen del conflicto?</h3>
+                <label><input type="radio" name="pregunta2" value="a"> El origen del universo, arjé</label>
+                <label><input type="radio" name="pregunta2" value="b"> La verdad universal contra el relativismo</label>
+                <label><input type="radio" name="pregunta2" value="c"> Las formas de gobierno</label>
+                <div class="correccion"></div>
+            </div>
+
+            <div class="pregunta" id="bloque3">
+                <h3>3. ¿Cuáles fueron los sofistas más importantes?</h3>
+                <label><input type="radio" name="pregunta3" value="a"> Descartes y Aristóteles</label>
+                <label><input type="radio" name="pregunta3" value="b"> Nietzsche y Marx</label>
+                <label><input type="radio" name="pregunta3" value="c"> Protágoras y Gorgias</label>
+                <div class="correccion"></div>
+            </div>
+
+            <div class="pregunta" id="bloque4">
+                <h3>4. ¿Cuál NO fue una aportación sofista?</h3>
+                <label><input type="radio" name="pregunta4" value="a"> Materialismo Marxista</label>
+                <label><input type="radio" name="pregunta4" value="b"> Convencionalismo democrático</label>
+                <label><input type="radio" name="pregunta4" value="c"> Relativismo moral</label>
+                <div class="correccion"></div>
+            </div>
+
+            <div class="pregunta" id="bloque5">
+                <h3>5. ¿Cómo murió Sócrates?</h3>
+                <label><input type="radio" name="pregunta5" value="a"> Envenenado con toxina botulínica</label>
+                <label><input type="radio" name="pregunta5" value="b"> Envenenado con cicuta</label>
+                <label><input type="radio" name="pregunta5" value="c"> Se suicidó</label>
+                <div class="correccion"></div>
+            </div>
+
+            <button type="submit">Corregir respuestas</button>
+
+        </form>
+
+        <div id="resultado"></div>
+
+    </div>
+
+    <script src="codigo.js"></script>
+
+</body>
+</html>

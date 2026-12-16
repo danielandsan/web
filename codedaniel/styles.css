@@ -1,0 +1,57 @@
+body{
+        background: url(images.jpg);
+    }
+body{
+    background-color: rgb(176, 252, 255);
+    color:rgb(255, 253, 253);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+    * {
+        box-sizing: border-box;
+    }
+    h1 {
+        color: rgb(255, 255, 0);
+    }
+
+    .destacado {
+        background-color: rgba(0, 255, 128, 0.61);
+        padding: 5px;
+        width: 478px;
+    }
+    #titulo-principal{
+        color: darkred;
+    }
+    #caja1{
+        width: 200px;
+        float: left;
+        margin-right: 15px;
+        margin-bottom: 20px;
+    }
+    input {
+        background-color: rgb(126, 145, 255);
+        color: #ffffff;
+    }
+    select{
+        background-color: rgb(126, 145, 255);
+        color: #ffffff;
+    }
+    button{
+        background-color: rgb(248, 248, 101);
+        color: #d31a1a;
+        transition: background-color 0.3 ease, transform 0.3 ease;
+    }
+    article {
+        width: 150px;
+        padding: 10px;
+        border: 7px solid #c51b1b;
+        margin: 10px;
+        background-color: #ffffff;
+        box-shadow: 0px 0px 45px#ff0000;
+        color: #000000;
+    }
+    button:hover {
+        background-color: rgb(251, 255, 0);
+        transform: translateY(3px);
+    
+    }
+}
